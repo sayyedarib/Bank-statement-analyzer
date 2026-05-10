@@ -1,2 +1,2 @@
 # Bank-statement-analyzer
-Vibe Coded :)
+Vibe Coded :) but Don't worry your data remains local to your computer, Feel safe to use.........
